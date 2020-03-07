@@ -7,3 +7,5 @@ Today we:
 * Fabiha made a model using Onshape so we could visualize how it looks in three dimension.
 * Luke figured out how to use a soil moisturizer sensor to detect the nutrients level (humidity/moisturized). The humidity sensor would determine when to unblock the pipe and dispense the fertilizer into the soil. 
 * modified our materials list.
+
+![](https://docs.google.com/document/d/1EmGowyS1asLRYflMxsPuuSCaEpV6quxuqfLFcuNBVoA/edit)
