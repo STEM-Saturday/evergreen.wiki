@@ -6,4 +6,4 @@ Today we:
 * Sruti made a schematic diagram of our prototype to visualize how it would look. 
 * Fabiha made a model using Onshape to see how it would look in three dimension.
 * Luke figured out how to use a soil moisturizer sensor to detect the nutrients level (humidity/moisturized). The humidity sensor would determine when to unblock the pipe and dispense the fertilizer into the soil. 
-* We also modified our materials list.
+* modified our materials list.
